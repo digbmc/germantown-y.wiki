@@ -1,7 +1,3 @@
----
-title: documentation
-author: Fiona
---- 
 The above YAML is an example of how one would credit a page where they want to include a title and author. 
 
 # Understanding Markdown Files
