@@ -1,8 +1,3 @@
----
-title: documentation
-author: Fiona
---- 
-
 # Creating a Table of Contents
 The table of content feeds from the markdown of the history page. The bullet points are generated from heading levels (h2, h3, ...h6) Because the table of contents lists subheadings, the highest level of header should stay at level to (h2 in html, ## in markdown). Those headers will be in a bulleted list. Lower headers will be nested as bullet points within bullet points.
 
