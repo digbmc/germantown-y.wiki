@@ -1,3 +1,3 @@
 Welcome to the germantown-y wiki!
 
-this repository is for storing documentation
+This repository is for storing documentation
