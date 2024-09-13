@@ -1,8 +1,3 @@
----
-author: Anna Nguyen
-title: Metadata Documentation
----
-
 ## Table of Contents
 - [How to Add Items to the Archive](#how-to-add-items-to-the-archive)
   - [Uploading the Metadata](#uploading-the-metadata)
