@@ -1,7 +1,3 @@
----
-title: Outline
-author: fiona
----
 # Table of Contents
 ## [Getting Started](./background-info.md)
 - Creating a new branch
