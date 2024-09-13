@@ -18,7 +18,7 @@ If you want to work with the code for the site, you'll need some additional soft
 - [Install ImageMagick and Ghostscript](https://collectionbuilder.github.io/cb-docs/docs/software/optional/). This software processes files in the archive
 
 
-### Creating your local repository
+### Creating your Local Repository
 
 To create your local repository, we're going to be using VS Code's interface. You can also do this in the terminal. Copying an existing repository to your local computer is called cloning. For more detailed instructions, check [Collection Builder's guide on cloning a repository](https://collectionbuilder.github.io/cb-docs/docs/repository/clone/)
 
@@ -28,7 +28,7 @@ To create your local repository, we're going to be using VS Code's interface. Yo
 3. In the bar asking for a link to the remote repository, copy and paste this link: https://github.com/digbmc/germantown-y.git
 4. When prompted, decide where you want to store your repository. 
 
-#### Using terminal
+#### Using Terminal
 1. Open your terminal (Git Bash on Windows/Linux, Terminal for Mac) 
 - if you're interested in learning more about the terminal check out this [guide to the command line](https://digbmc.github.io/command-line/)
 
@@ -36,17 +36,17 @@ To create your local repository, we're going to be using VS Code's interface. Yo
 3. Once in that folder, input ``` git clone https://github.com/digbmc/germantown-y.git ``` and press enter
 4. Now in documents, there will be a folder titled germantown-y. Open it in VSCode 
 
-### Working with Git in terminal
+### Working with Git in Terminal
 You can either use [VS Code source control](https://code.visualstudio.com/docs/sourcecontrol/overview) or the terminal to work with Git in VS Code. While VS Code's source control can seem easier at first, terminal can sometimes be quicker and easier. This is a [cheat sheet for git commands](https://education.github.com/git-cheat-sheet-education.pdf)
 
-### Generating the site locally
+### Generating the Site Locally
 To generate the site locally, go to [Collection Builder's Guide](https://collectionbuilder.github.io/cb-docs/docs/repository/generate/)
 
 ## Site Structure 
 
 The repository has a lot of different folders, so before you start working, it's good to have a sense of what everything does.
 
-### How does Jekyll work? 
+### How does Jekyll Work? 
 Jekyll is a static site generator. It takes the files in the repository and turns them into a site. Like a math or programming input, there's an input and an output. Jekyll looks for certain things - HTML files in the layouts folder, and markdown in the posts folder. The content is then nested in the layout. The reason so many folders start with an underscore is that Jekyll specifically looks for those folders to pull content. 
 
 #### Liquid 
@@ -66,12 +66,12 @@ Jekyll also uses [liquid](https://jekyllrb.com/docs/liquid/), a templating langu
 - objects: archive items that are stored locally 
 - _pages: files for each page on the site
 
-### Important files
+### Important Files
 - _config.yml: this is where important information about the site is stored. Jekyll looks for it to configure the site. For example, this is where the metadata spreadsheet is set, where the title is set, the ignores, the plug-ins, and the collections used. (Note: If you change the config file while Jekyll is running, you'll need to stop the build and restart it)
 - .gitignored: This is where files and folders for git to ignore are listed.  It keeps version control neater and helps the site run faster.
 - 404.html: This is what loads if a link isn't found. If you want to change that page, change the 404 file. 
 
-### Guide to layouts
+### Guide to Layouts
 Layouts are HTML files that format how pages look. They're HTML files. They include divs and includes that format the content of a page. All of them have a liquid `{{ content }}` element somewhere, that takes the markdown from a page and places it in the layout.  
 
 #### Site Layouts: 
@@ -98,17 +98,17 @@ To get into the style of the site, you'll need a solid understanding of [CSS](ht
 Styling files can be found in the _sass folder. _bass.scss, _custom.scss, _pages.scss, _them-colors.scss, and _theme-utilities.scss are CollectionBuilder's stylesheets. _custom.scss overrides the other stylesheets, and it's where the styling for this site is. 
 
 
-### color changes 
+### Color Changes 
 
 A big component of site styling is color. 
 
 This is a guide on how to change the colors of different elements on the site. It assumes you have a decent understanding of CSS, SASS, Bootstrap, and HTML.
 
-## Overall theme
+## Overall Theme
 
 Collection Builder runs on Bootstrap, a CSS framework with a built-in color palette. ([More information on Bootstrap's color pallete](https://getbootstrap.com/docs/5.0/customize/color/)) Those colors can be changed in config-theme-colors.csv (_data/) If you go into the file you'll see that each bootstrap color corresponds with a hex code. If you deleted those hex codes the colors would go back to Bootstrap's original palette. 
 
-## Getting specific
+## Getting Specific
 
 However, the theme doesn't change everything. Sometimes you'll need specific classes. If you look in _custom.scss, the style sheet that changes the default scss, you'll notice specific classes for navbar items, colors, images, etc. If you want to get more specific, you may have to add a class. 
 
@@ -116,11 +116,11 @@ However, the theme doesn't change everything. Sometimes you'll need specific cla
 
 When it comes to making colors accessible, contrast is key. [WebAIM's contrast checker](https://webaim.org/resources/contrastchecker/) is a good tool to use. 
 
-### iframes 
+### Iframes 
 
 iFrames are used across the site for embedding leaflet maps and the timeline 
 
-#### timeline 
+#### Timeline 
 The timeline on the history page is generated with an iframe. On the history layout, line 6: 
 
 ```<iframe src='https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=1cY9J-XJMjoE2zsrY107C04k1gsyULF2o-maf0OON_-w&font=Default&lang=en&initial_zoom=2&height=650' width='100%' height='650' webkitallowfullscreen mozallowfullscreen allowfullscreen frameborder='0'></iframe>```
