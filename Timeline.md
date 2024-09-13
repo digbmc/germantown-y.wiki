@@ -19,7 +19,7 @@ Here is the site to get you started
 
 TimelineJS has documentation which you can find here [TimelineJS Documentation](https://timeline.knightlab.com/docs/using-spreadsheets.html)
 
-# Working with the Spreadsheet: Additional Customization Tips
+# Working with the Spreadsheet
 ## Dates 
 - Only use numbers 
 - To use words like 'January', input text into the Display Date column
