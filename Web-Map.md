@@ -7,9 +7,9 @@
 # Webmap Documentation
 
 ## Table of Contents
-- Prerequisites
-- Adding Items to Map
-- Advanced Customization
+- [Prerequisites](#prerequisites)
+- [Adding Items to Map](#Adding-Items-to-the-Map)
+- [Advanced Customization](#advanced-Customization)
 
 ## Prerequisites
 This tutorial assumes that you have already cloned the repository and you are working on your own branch. If you have not done so, go to https://github.com/digbmc/germantown-y/docs/background-info.md and follow the instructions before beginning this tutorial.
