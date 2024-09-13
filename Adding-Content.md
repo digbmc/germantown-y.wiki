@@ -14,10 +14,10 @@ permalink: browse.html
 
 Title and layout are essential variables for new pages. If you don't need any special styling, the layout should be default. Check out the [advanced documentation](advanced.md) for more on layouts. The permalink is also important here: it specifies the location of the page. Keep it short, and similar to the title. 
 
-## creating pages
+## Creating Pages
 If you need to create a page outside of Exhibits, create a markdown file in the _posts folder. The naming convention for pages is lowercase with dashes between words. 
 
-## working on existing pages
+## Working on Existing Pages
 Exhibit files can be found in the _exhibts folder, the rest of the pages are in _posts. To edit the content of the page, work below the front matter. Everything in that section of the file will be pulled when the site generates content. 
 
 ### Text
