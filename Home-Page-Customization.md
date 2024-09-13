@@ -2,7 +2,7 @@
 
 Interested in customizing the homepage? Here are some basic changes you can make
 
-## Changing the image banner 
+## Changing the Image Banner 
 To change the first image on the home page open _data/theme.yml. Under the home page section, you'll see three variables: 
 
 ```
@@ -18,7 +18,7 @@ Home-title-y-padding will set the size of the image. To make it bigger set it to
 
 Home-banner-image-position sets the position of the image. There's nothing in it right now, which means by default it will move to the center.
 
-## Changing site settings 
+## Changing Site Settings 
 After the image banner, there's a description box introducing users to the site. To change it, open up _config.yml. Scroll down to the site settings section. There are 4 variables. 
 
 ```
