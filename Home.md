@@ -23,7 +23,7 @@ The project is designed with the goal of looking at history in new ways, and an 
 - [Create a New Exhibit](Creating-an-Exhibit.md)
 - [Timeline](Timeline.md)
 
-## [Customitmization](Home-Page-Customization.md)
+## [Customization](Home-Page-Customization.md)
 - changing image banner
 - changing site settings
 
