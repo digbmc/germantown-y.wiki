@@ -23,7 +23,7 @@ The project is designed with the goal of looking at history in new ways, and an 
 - [Create a New Exhibit](Creating-an-Exhibit.md)
 - [Timeline](Timeline.md)
 
-## [Custogitmization](Home-Page-Customization.md)
+## [Customitmization](Home-Page-Customization.md)
 - changing image banner
 - changing site settings
 
@@ -35,7 +35,7 @@ The project is designed with the goal of looking at history in new ways, and an 
 - [Carousel](Carousel.md)
 - [Creating a Table of Contents](Creating-a-Table-of-Contents.md)
 
-##[Advanced Documentation for More Information](Advanced.md)
+## [Advanced Documentation for More Information](Advanced.md)
 - [Reading Markdown](Reading-Markdown.md)
 - [Working with Metadata](Working-with-Metadata.md)
 
