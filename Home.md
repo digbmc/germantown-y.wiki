@@ -28,13 +28,13 @@ The project is designed with the goal of looking at history in new ways, and an 
 - [ Floorplan Map](5.-Floorplan-Map)
 - [ Web Map](6.-Web-Map.md)
 
-## [ Customization](7.-Home-Page-Customization.md
+## [ Customization](7.-Home-Page-Customization)
 - changing image banner
 - changing site settings
 
 ## Additional Features
-- [ Carousel](8.-Carousel.md)
-- [ Creating a Table of Contents](9.-Creating-a-Table-of-Contents.md)
+- [ Carousel](8.-Carousel)
+- [ Creating a Table of Contents](9.-Creating-a-Table-of-Contents)
 
 ## [Advanced Documentation for More Information](Advanced)
 - [Reading Markdown](Reading-Markdown)
