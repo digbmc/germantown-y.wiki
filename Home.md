@@ -9,7 +9,7 @@ The aim of the website is to to build a digital exhibition that tells the story 
 
 The project is designed with the goal of looking at history in new ways, and an important factor to that is collaboration. The site is designed to be added to.
 
-## [Getting Started](Background-Information) 
+## [Getting Started](1. Background-Information) 
 - Creating a new branch
 - Merging work with site
 - Tools for guidance
