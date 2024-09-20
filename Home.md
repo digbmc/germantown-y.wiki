@@ -20,7 +20,7 @@ The project is designed with the goal of looking at history in new ways, and an 
     - using terminal
 
 ## History Page
-- [2. Create a New Exhibit](Creating-an-Exhibit.md)
+- [Create a New Exhibit](Creating-an-Exhibit.md)
 - [Timeline](Timeline.md)
 
 
