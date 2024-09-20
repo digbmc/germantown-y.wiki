@@ -20,8 +20,8 @@ The project is designed with the goal of looking at history in new ways, and an 
     - using terminal
 
 ## History Page
-- [Create an Exhibit](2.-Creating-an-Exhibit)
-- [Timeline](Timeline)
+- [ Create an Exhibit](2.-Creating-an-Exhibit)
+- [ Timeline](4.-Timeline.md)
 
 
 ## Map 
