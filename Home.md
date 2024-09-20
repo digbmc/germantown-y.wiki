@@ -9,7 +9,7 @@ The aim of the website is to to build a digital exhibition that tells the story 
 
 The project is designed with the goal of looking at history in new ways, and an important factor to that is collaboration. The site is designed to be added to.
 
-## [Getting Started](Background-Information.md) 
+## [Getting Started](Background-Information) 
 - Creating a new branch
 - Merging work with site
 - Tools for guidance
@@ -20,25 +20,25 @@ The project is designed with the goal of looking at history in new ways, and an 
     - using terminal
 
 ## History Page
-- [Create a New Exhibit](Creating-an-Exhibit.md)
-- [Timeline](Timeline.md)
+- [Create a New Exhibit](Creating-an-Exhibit)
+- [Timeline](Timeline)
 
 
 ## Map 
-- [Floorplan Map](Floorplan-Map.md)
+- [Floorplan Map](Floorplan-Map)
 - [Web Map](Web-Map.md)
 
-## [Customization](Home-Page-Customization.md)
+## [Customization](Home-Page-Customization)
 - changing image banner
 - changing site settings
 
 ## Additional Features
-- [Carousel](Carousel.md)
-- [Creating a Table of Contents](Creating-a-Table-of-Contents.md)
+- [Carousel](Carousel)
+- [Creating a Table of Contents](Creating-a-Table-of-Contents)
 
-## [Advanced Documentation for More Information](Advanced.md)
-- [Reading Markdown](Reading-Markdown.md)
-- [Working with Metadata](Working-with-Metadata.md)
+## [Advanced Documentation for More Information](Advanced)
+- [Reading Markdown](Reading-Markdown)
+- [Working with Metadata](Working-with-Metadata)
 
 
 
