@@ -19,16 +19,16 @@ The project is designed with the goal of looking at history in new ways, and an 
     - using VS Code
     - using terminal
 
-## History Page
+## Building the History Page
 - [ Create an Exhibit](2.-Creating-an-Exhibit)
-- [ Timeline](4.-Timeline)
+- [ Timeline Features](4.-Timeline)
 
 
 ## Map 
 - [ Floorplan Map](5.-Floorplan-Map)
 - [ Web Map](6.-Web-Map.md)
 
-## [ Customization](7.-Home-Page-Customization.md
+## [ Customization](7.-Home-Page-Customization)
 - changing image banner
 - changing site settings
 
