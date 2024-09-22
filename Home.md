@@ -33,8 +33,8 @@ The project is designed with the goal of looking at history in new ways, and an 
 - changing site settings
 
 ## Additional Features
-- [ Carousel](8.-Carousel.md)
-- [ Creating a Table of Contents](9.-Creating-a-Table-of-Contents.md)
+- [ Carousel](8.-Carousel)
+- [ Creating a Table of Contents](9.-Creating-a-Table-of-Contents)
 
 ## [Advanced Documentation for More Information](Advanced)
 - [Reading Markdown](Reading-Markdown)
