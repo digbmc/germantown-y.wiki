@@ -41,6 +41,7 @@ The project is designed with the goal of looking at history in new ways, and an 
 - [Working with Metadata](Working-with-Metadata)
 
 ## [Advanced Documentation](Advanced)
+- customizing the site beyond adding content
 
 
 
