@@ -32,13 +32,15 @@ The project is designed with the goal of looking at history in new ways, and an 
 - changing image banner
 - changing site settings
 
-## Additional Features
+## Additional Features 
 - [ Carousel](8.-Carousel)
 - [ Creating a Table of Contents](9.-Creating-a-Table-of-Contents)
-
-## [Advanced Documentation for More Information](Advanced)
 - [Reading Markdown](Reading-Markdown)
+
+## Metadata
 - [Working with Metadata](Working-with-Metadata)
+
+## [Advanced Documentation](Advanced)
 
 
 
