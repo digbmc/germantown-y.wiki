@@ -45,7 +45,7 @@ The project is designed with the goal of looking at history in new ways, and an 
 - Working locally
 - Site Structure
 - Accessibility
-= Navigation Bar
+- Navigation Bar
 
 
 
