@@ -6,30 +6,20 @@ The aim of the website is to to build a digital exhibition that tells the story 
 The project is designed with the goal of looking at history in new ways, and an important factor to that is collaboration using Github! Relevant information can be found in the [ Getting Started](1.-Getting-Started) which can be accessed below too.
 
 ## [ Getting Started](1.-Getting-Started) 
-- Creating a new branch
-- Merging work with site
-- Tools for guidance
-- Terms to know
-- Software to Install
-- Creating local repository
-    - using VS Code
-    - using terminal
+Getting Started discusses the software needed to work and edit the Germantown website. It includes important terms to know and how to navigate the site technically. 
 
-## Building the History Page
+## Editing Content
 - [ Create an Exhibit](2.-Creating-an-Exhibit)
-- [ Timeline Features](4.-Timeline)
-
-
-## Map 
+- [ Timeline Features](4.-Timeline) 
 - [ Floorplan Map](5.-Floorplan-Map)
 - [ Web Map](6.-Web-Map.md)
 
 ## [ Customization](7.-Home-Page-Customization)
 - changing image banner
-- changing site settings
+- changing description box under image banner
+- [ Carousel](8.-Carousel)
 
 ## Additional Features 
-- [ Carousel](8.-Carousel)
 - [ Creating a Table of Contents](9.-Creating-a-Table-of-Contents)
 - [Reading Markdown](Reading-Markdown)
 
