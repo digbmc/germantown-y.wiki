@@ -6,7 +6,8 @@ The aim of the website is to to build a digital exhibition that tells the story 
 The project is designed with the goal of looking at history in new ways, and an important factor to that is collaboration using Github! Relevant information can be found in the [ Getting Started](1.-Getting-Started) which can be accessed below too.
 
 ## [ Getting Started](1.-Getting-Started) 
-Getting Started discusses the software needed to work and edit the Germantown website. It includes important terms to know and how to navigate the site technically. 
+Getting Started discusses the software needed to work and edit the Germantown website. 
+It includes important terms to know and how to navigate the site technically. 
 
 ## Editing Content
 - [ Create an Exhibit](2.-Creating-an-Exhibit)
