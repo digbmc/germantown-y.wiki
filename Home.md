@@ -1,13 +1,10 @@
 # Germantown YWCA: A Social History of a Building
- The site was built using [CollectionBuilder](https://collectionbuilder.github.io/)
+The Germantown YWCA: A Social History of a Building website, built using [CollectionBuilder](https://collectionbuilder.github.io/), aims to provide users with a comprehensive resource to explore the history and significance of the YWCA in Germantown. This documentation offers thorough instructions and guidelines for navigating the site, understanding its interactive features, and utilizing its functionalities effectively.
 
-The aim of the website is to to build a digital exhibition that tells the story of the now-abandoned Germantown YWCA building on Germantown Avenue in Philadelphia. The site is built with interactivity in mind, utilizing web maps, digital timelines, and digital archives, allowing users to explore the history of the YWCA in new ways. 
-
-The project is designed with the goal of looking at history in new ways, and an important factor to that is collaboration using Github! Relevant information can be found in the [ Getting Started](1.-Getting-Started) which can be accessed below too.
+With various interactive features, including exhibits, timelines, and maps, the documentation serves as a crucial guide for users to engage with these features easily. Additionally, it addresses collaborating with others, particularly in working efficiently with GitHub repositories. Relevant information can be found in the [ Getting Started](1.-Getting-Started) which can be accessed below too. 
 
 ## [ Getting Started](1.-Getting-Started) 
-Getting Started discusses the software needed to work and edit the Germantown website. 
-It includes important terms to know and how to navigate the site technically. 
+The Getting Started section discusses the software needed to work on and edit the Germantown website. It includes essential terminology and technical navigation tips.
 
 ## Editing Content
 - [ Create an Exhibit](2.-Creating-an-Exhibit)
