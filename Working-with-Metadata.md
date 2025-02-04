@@ -87,11 +87,14 @@ Note: Avoid adding commas in specific fields, as CSV files use commas to track d
 
 More information: about this field. Object Identifiers are used for identifying each object on the website and will be used to create each item’s URL. Therefore, the object ID must be a unique string consisting of only lowercase characters and containing no spaces or special characters. However, dashes ( - ) and underscores ( _ ) are fine.
 
+
 **Filename:** In the CSV file, the filename should follow this format: arc_001.jpg. Continue with that format for data consistency. Make sure the filename is the same as the name of the file/content you will be uploading (this will be in a later step).  The filename can also be an image address. Image addresses are URLs that direct a web browser to an image file on the internet. You can usually obtain an image address by right-clicking on an image online and selecting the Copy image address option. It is best practice to use the image address URL if the image came from an online collection.
 
 More information: about this field. Like the Object ID, the filename should be a unique string with no special characters (dashes and underscores are fine). This field helps the Collection builder find the file you want to associate with the metadata in the row.
 
+
 **Title**: The title will be used to name the content/object you are adding to the archive on the website.
+
 
 **Creator**: Insert the author of the file here in this format LastName, FirstName. Then, use semicolons to separate multiple authors.
 
@@ -100,12 +103,14 @@ If commas are messing with the formatting, you will need to wait until you uploa
 The input should look something like this:
 >“WHYY photographer, Bob, John, Sugar, Cain”
 
+
 **Date:** the date should be formatted like this: YYYY-DD-MM. 
 
 An example would look like this: 
 >2012-21-06 or 2000
 
 If the month and day are not known it is okay to just put the year.
+
 
 **Description**: This field is used to talk about the file you specified in filename. Insert context about the file in this field.
 
@@ -118,19 +123,25 @@ Like this:
 Additionally subjects must be from the Library of Congress. It might be helpful to look around on one of the versions of the LC Authorities site ([old version](https://authorities.loc.gov/)  or [new version](https://id.loc.gov/authorities/subjects.html)) and find some of the headings there. 
 Lastly, keep the headings simple and have no more than three.
 
+
 **Location:** Insert an address for this field if the file is associated with a location.
+
 
 **Latitude and Longitude:** If there is an address to the file add the coordinates as well.
 
+
 **Source:** Input where the file came from in this field.
 
+
 **Identifier:** If the file/object you are adding to the archive has an identifier (usually items from collection have identifiers) insert it in this field.
+
 
 **Type:** The type specifies what kind of file the object is. This field can be a one or two value input and should follow the [DCMI Type Vocabulary](https://www.dublincore.org/specifications/dublin-core/dcmi-type-vocabulary/2003-02-12/). 
 If a second value is going to be inputted the second value should further specify the file type and should be separated by a semicolon ( ; ).
 
 Like so: 
 >Image;StillImage
+
 
 **Format:** This field indicates the item’s media type. The format for common items should follow the [MIME type standard](https://www.iana.org/assignments/media-types/media-types.xhtml) where a type is followed by a subtype and the subtype is concatenated by a slash ( / ). Here are some common MIME type values:
 
@@ -139,15 +150,21 @@ Like so:
 - Audio: audio/mp3
 - Video: video/mp4
 
+
 **Language:** Indicate the language the file uses in this field.
+
 
 **Rights:** This field is for describing the rights over the file in a free-text style.
 
+
 **Rights Statement:** Input the URL of the rights statement of the file in this field. The URL can be from [creativecommons.org](https://creativecommons.org/) or  [rightsstatements.org](https://rightsstatements.org/en/).
+
 
 **Display_template:** The display_template field sets the template type for the item in the archive and helps identify the representation of the item on other pages. If this field is not filled out, a default setting will be applied. Default supported options include image, pdf, video, audio, record, item, panorama, compound_object, and multiple. Templates can be viewed and created in the layout folder.
 
+
 **Image_alt_text:** Insert alt text for the image here. Alt text provides a description of the image for screen readers to use, which helps increase accessibility.
+
 
 Here is an example input:
 > Objectid: arc_007
@@ -191,6 +208,7 @@ Here is an example input:
 >Image_alt_text: Image of the Germantown YWCA building and the Pastorius Monument taken from the viewpoint in Vernon Park. The building is in poor condition.
 >
 >Object_transcript:
+
 ### Metadata of the Archive
 The metadata schema we are using is [Dublin Core](https://www.dublincore.org/resources/metadata-basics/). It includes, but is not limited to, [15 main elements](https://www.dublincore.org/specifications/dublin-core/dces/): Creator, Contributor, Publisher, Title, Date, Language, Format, Subject, Description, Identifier, Relation, Source, Type, Coverage, and Rights.
 
