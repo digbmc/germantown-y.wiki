@@ -84,11 +84,9 @@ Now, to make changes download the CSV file onto your device. If you have a sprea
 
 If you do not have a spreadsheet application downloaded, head over to a browser spreadsheet application for editing. For this example, I will be using Google Sheets. First, open the file picker. It's a button shaped like a folder near the grid view button (which looks like a grid) and the sort option button (which has an A and Z on it) on the right side of the screen. <!-- For this one, I would include image(s) and circle the points you're discussing. -->
 
-![Locating File picker on Google Sheets](screenshots/upload-csv1.jpg)
 
 A pop-up should appear. In the pop-up, select the Upload option. Now, either browse for or drag the **germantown-y-metadata.csv** file from your folder into Google Sheets. Once uploaded, the cells should be filled with the metadata.
 
-![Upload selection on Google Sheets](screenshots/upload-csv2.jpg)
 
 ## Formatting the Metadata
 First, follow steps on [*Setting up the Metadata for Editing*](#setting-up-the-metadata-for-editing) if you do not already have a metadata spreadsheet. After obtaining a metadata spreadsheet, you are now ready to edit the metadata.
