@@ -134,6 +134,8 @@ Lastly, keep the headings simple and have no more than three.
 
 **Location:** Insert an address for this field if the file is associated with a location.
 
+
+
 **Latitude and Longitude:** If there is an address to the file add the coordinates as well.
 
 **Source:** Input where the file came from in this field.
