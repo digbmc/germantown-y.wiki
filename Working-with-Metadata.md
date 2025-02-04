@@ -381,7 +381,7 @@ To get started, add the parent item and child items onto the metadata spreadshee
 
 After adding parentid and indicating relationships within files, set the display_template or format value of the parent object to compound_object. If all items being added to the compound objects are images, set the value to multiple to create a multiple object, as they are used to display a set of images.
 
-Now that the spreadsheet is set up to contain coumpound objects, you can now start [uploading the metadata](#uploading-the-metadata) in order to see changes.
+Now that the spreadsheet is set up to contain compound objects, you can now start [uploading the metadata](#uploading-the-metadata) in order to see changes.
 
 #### Oral Histories
 Oral histories are audio files that can be added to the archive. These files usually come with a transcript; therefore, it is good to make them compound objects.
