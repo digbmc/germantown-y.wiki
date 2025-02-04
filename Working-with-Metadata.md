@@ -132,8 +132,6 @@ Lastly, keep the headings simple and have no more than three.
 
 **Location:** Insert an address for this field if the file is associated with a location.
 
-
-
 **Latitude and Longitude:** If there is an address to the file add the coordinates as well.
 
 **Source:** Input where the file came from in this field.
@@ -163,7 +161,7 @@ Like so:
 
 **Object_location:** The Object_location field indicates where the object can be found and is also what Collection builder uses to find the object to display.
 
-If the object will be uploaded to the repository insert a relative path ending in the filename of the object into the Object_location field on the spreadsheet. Most items uploaded on to the repoitory will be in the objects folder, therefore the relative path will start with Objects. 
+If the object will be uploaded to the repository insert a relative path ending in the filename of the object into the Object_location field on the spreadsheet. Most items uploaded onto the repository will be in the objects folder, therefore the relative path will start with Objects. 
 
 An example value may look like this:
 ```/objects/arc_008.jpg```
