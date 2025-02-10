@@ -1,5 +1,4 @@
 ---
-author: Anna Nguyen
 title: Metadata Documentation
 ---
 
