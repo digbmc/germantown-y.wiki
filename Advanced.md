@@ -120,13 +120,6 @@ When it comes to making colors accessible, contrast is key. [WebAIM's contrast c
 
 iFrames are used across the site for embedding leaflet maps and the timeline 
 
-#### Timeline 
-The timeline on the history page is generated with an iframe. On the history layout, line 6: 
-
-```<iframe src='https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=1cY9J-XJMjoE2zsrY107C04k1gsyULF2o-maf0OON_-w&font=Default&lang=en&initial_zoom=2&height=650' width='100%' height='650' webkitallowfullscreen mozallowfullscreen allowfullscreen frameborder='0'></iframe>```
-
-To change the timeline, copy the link from [TimelineJS](https://timeline.knightlab.com/) and put it in src 
-
 #### Maps 
 From line 13 of the leaflet layout: 
 ``` <iframe src='{{ site.baseurl }}/{{page.title | downcase }}-js.html' width='100%' height='650' webkitallowfullscreen mozallowfullscreen allowfullscreen frameborder='0'></iframe>```
