@@ -165,8 +165,8 @@ To sort histories by categories add a tag to the yml of an exhibit, for example
 
 Then, to create a new category on the exhibits page, add a for loop for each tag. 
 
-'''
- <h2 class = "people">People</h2>
+
+'''<h2 class = "people">People</h2>
       {% assign people_exhibits = site.exhibits | where:"tag","people" %}
       {% for exhibit in people_exhibits %}
       
@@ -184,8 +184,8 @@ Then, to create a new category on the exhibits page, add a for loop for each tag
             </div>
           </div>
         </div>
-      {% endfor %}
-'''
+      {% endfor %}'''
+
 
 The assign function creates a new variable for every exhibit post with the tag people in it. Then, the for loop runs through each post in people_exhibits and creates a card for it. The id on the header element creates a link within the page to navigate towards. 
 
