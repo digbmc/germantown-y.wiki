@@ -155,3 +155,43 @@ So then there is the structure of parent, url, children
 ## Navigation Flow 
 - From the Home page (/), you can navigate to History (/history.html).
 - The Credits menu item includes two subpages: About (/credits.html) and People (/people). These will appear as a dropdown menu when you click on credits in the navigation bar. 
+
+
+## Sorting histories by categories 
+
+To sort histories by categories add a tag to the yml of an exhibit, for example 
+
+'tag: places'
+
+Then, to create a new category on the exhibits page, add a for loop for each tag. 
+
+'''
+ <h2 class = "people">People</h2>
+      {% assign people_exhibits = site.exhibits | where:"tag","people" %}
+      {% for exhibit in people_exhibits %}
+      
+        <div class = "col-lg-6 col-md-12 col-sm-12 my-2 homepage-card ">
+          <div class="card">
+            <div class = "rounded-top img-card">
+            {% include feature/image.html objectid=exhibit.img caption=false width=100 class=card-img-top %}
+            </div>
+          
+            <!-- <img class="card-img-top py-2" src="{{site.baseurl}}/objects/{{ exhibit.img }} " alt="{{ exhibit.alt }}">  -->
+            <div class="card-body">
+              <h2 class="card-title">{{ exhibit.title }}</h2>
+              <p class="card-text"> {{ exhibit.description }} </p>
+              <a href="{{ site.baseurl }}/{{ exhibit.url }}" class="btn btn-secondary text-dark ">Read</a>
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+'''
+
+The assign function creates a new variable for every exhibit post with the tag people in it. Then, the for loop runs through each post in people_exhibits and creates a card for it. The id on the header element creates a link within the page to navigate towards. 
+
+### Adding hyperlinks to the nav bar
+
+
+At the top of the page, there a navigation bar with buttons the jump to the headers of each tag. To add a new hyperlink, add a new link element like this one: 
+
+'<a href="#people" class="btn text-dark btn-secondary">People</a>'
