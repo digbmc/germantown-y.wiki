@@ -1,5 +1,5 @@
 ---
-title: Metadata Documentation
+title: Archive and Metadata Documentation
 ---
 
 ## Table of Contents
